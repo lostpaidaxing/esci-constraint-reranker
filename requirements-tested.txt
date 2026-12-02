@@ -1,0 +1,10 @@
+# Core versions tested locally on Python 3.11.15, Windows, RTX 3060 Laptop 6GB.
+# Install torch==2.7.1 from the CUDA 12.6 wheel index separately.
+transformers==4.57.6
+numpy==1.26.4
+pandas==3.0.5
+pyarrow==25.0.0
+PyYAML==6.0.3
+huggingface-hub==0.36.2
+pytest==8.4.2
+# Full local environment snapshot: reports/local-environment-freeze.txt.

@@ -1,0 +1,68 @@
+{
+  "train_sha256": "bec9e330978deb36975026d2347de4950627cbded21caf8f89e78be166908822",
+  "rows": 377896,
+  "queries": 18799,
+  "eligible_queries": 18799,
+  "flagged_E": 37242,
+  "flagged_S": 4774,
+  "masked_gte_inversions": 6122,
+  "old_pool": {
+    "CI": 1315,
+    "ES": 20310,
+    "EI": 5104,
+    "SI": 4718,
+    "EC": 1617,
+    "SC": 1942
+  },
+  "new_pool": {
+    "CI": 2456,
+    "ES": 38658,
+    "EI": 10401,
+    "SI": 9516,
+    "EC": 3273,
+    "SC": 3768
+  },
+  "new_pool_queries": 17739,
+  "old_pool_queries": 17739,
+  "new_queries_with_four": 16306,
+  "exposure": {
+    "ordinary": [
+      {},
+      {}
+    ],
+    "legacy": [
+      {
+        "hard_draws": 35706,
+        "repeat_hard_draws": 11552
+      },
+      {
+        "hard_draws": 35322,
+        "repeat_hard_draws": 11335
+      }
+    ],
+    "joint": [
+      {
+        "hard_draws": 35006,
+        "repeat_hard_draws": 0
+      },
+      {
+        "hard_draws": 35006,
+        "repeat_hard_draws": 0
+      }
+    ]
+  },
+  "all_branch_repeat_draws": {
+    "ordinary": [
+      2019,
+      2070
+    ],
+    "legacy": [
+      12909,
+      12709
+    ],
+    "joint": [
+      0,
+      0
+    ]
+  }
+}

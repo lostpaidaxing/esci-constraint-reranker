@@ -1,0 +1,20 @@
+{
+  "ordinary": {
+    "es_share": 0.5582211819777648,
+    "es_neg_gte_top3": 0.0930293501048218,
+    "es_gte_inverted": 0.28532971221650466,
+    "both_disagree": 405
+  },
+  "legacy": {
+    "es_share": 0.5739135060375552,
+    "es_neg_gte_top3": 0.29803503568449347,
+    "es_gte_inverted": 0.6220224302530355,
+    "both_disagree": 2676
+  },
+  "joint": {
+    "es_share": 0.5651630405872653,
+    "es_neg_gte_top3": 0.22749305849687043,
+    "es_gte_inverted": 0.5948515224245847,
+    "both_disagree": 0
+  }
+}

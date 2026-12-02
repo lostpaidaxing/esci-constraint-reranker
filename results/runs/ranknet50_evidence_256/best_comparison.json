@@ -1,0 +1,124 @@
+{
+  "plain_step": 2000,
+  "joint_step": 1000,
+  "metrics": {
+    "queries": 2089,
+    "candidates": 41757,
+    "exp5": 0.7132516712723087,
+    "exp10": 0.7460974775840105,
+    "model_number_query": 0.7884331324907353,
+    "specification_query": 0.8025213777698882,
+    "accessory_query": 0.7351943854673693,
+    "expfull": 0.8511993409764906,
+    "linear5": 0.7192878881026719,
+    "linear10": 0.7521937121165495,
+    "linearfull": 0.8569056873175775,
+    "exact1": 0.7314504547630445,
+    "irrelevant1": 0.07707036859741503,
+    "mrr": 0.8242266748729171,
+    "recall": 0.46677573915580983,
+    "inversion": 0.3097186259400034,
+    "es_queries": 1808
+  },
+  "plain_metrics": {
+    "queries": 2089,
+    "candidates": 41757,
+    "exp5": 0.5761895900672491,
+    "exp10": 0.6370772189712754,
+    "model_number_query": 0.6662784341323914,
+    "specification_query": 0.6798590598107732,
+    "accessory_query": 0.6147151896224454,
+    "expfull": 0.7828166507037355,
+    "linear5": 0.5857036814938401,
+    "linear10": 0.6466739403842237,
+    "linearfull": 0.7915066074640281,
+    "exact1": 0.5710866443274294,
+    "irrelevant1": 0.11967448539971279,
+    "mrr": 0.7010662426770613,
+    "recall": 0.35187574940266786,
+    "inversion": 0.42998179092075267,
+    "es_queries": 1808
+  },
+  "paired": {
+    "exp10_delta": 0.10902025861273493,
+    "ci95": [
+      0.09947313706085154,
+      0.11835064300301723
+    ],
+    "all_query_top1_downgrade": {
+      "count": 222,
+      "denominator": 2089,
+      "rate": 0.10627094303494496
+    },
+    "es_repair": {
+      "count": 353,
+      "denominator": 563,
+      "rate": 0.6269982238010657
+    },
+    "all_s_to_e": {
+      "count": 353,
+      "denominator": 563,
+      "rate": 0.6269982238010657
+    },
+    "loss_of_exact": {
+      "count": 190,
+      "denominator": 1193,
+      "rate": 0.15926236378876782
+    },
+    "e_to_i": {
+      "count": 51,
+      "denominator": 1193,
+      "rate": 0.04274937133277452
+    },
+    "matrix": {
+      "E": {
+        "E": 1003,
+        "S": 108,
+        "C": 31,
+        "I": 51
+      },
+      "S": {
+        "E": 353,
+        "S": 179,
+        "C": 9,
+        "I": 22
+      },
+      "C": {
+        "E": 45,
+        "S": 8,
+        "C": 29,
+        "I": 1
+      },
+      "I": {
+        "E": 127,
+        "S": 33,
+        "C": 3,
+        "I": 87
+      }
+    }
+  },
+  "repairs": {
+    "all": {
+      "wrong_before": 111737,
+      "fixed": 62441,
+      "repair_rate": 0.5588211604034474,
+      "correct_before": 133004,
+      "newly_wrong": 37810,
+      "damage_rate": 0.2842771645965535,
+      "net_correct_pairs": 24631,
+      "queries_with_misses": 2057,
+      "query_macro_repair_rate": 0.5707729636490853
+    },
+    "ES": {
+      "wrong_before": 50112,
+      "fixed": 28322,
+      "repair_rate": 0.5651740102171137,
+      "correct_before": 65154,
+      "newly_wrong": 16976,
+      "damage_rate": 0.2605519231359548,
+      "net_correct_pairs": 11346,
+      "queries_with_misses": 1706,
+      "query_macro_repair_rate": 0.5985066494697197
+    }
+  }
+}

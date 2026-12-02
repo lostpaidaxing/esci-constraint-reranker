@@ -1,0 +1,47 @@
+{
+  "fusion_w40": {
+    "exponential": {
+      "queries": 2089,
+      "rows": 41757,
+      "zero_idcg_queries": 0,
+      "zero_idcg_policy": "include_as_zero",
+      "gain_transform": "2**gain-1",
+      "tie_break": "product_id ascending",
+      "ndcg@5": 0.7793546421569364,
+      "ndcg@10": 0.8079327203561221,
+      "slices": {
+        "model_number_query": {
+          "queries": 299,
+          "ndcg@10": 0.8286864214487172
+        },
+        "specification_query": {
+          "queries": 65,
+          "ndcg@10": 0.8422062461435232
+        },
+        "accessory_query": {
+          "queries": 59,
+          "ndcg@10": 0.8115006109378258
+        }
+      },
+      "exact_at_1": 0.7999042604116803,
+      "irrelevant_at_1": 0.051220679751077074,
+      "exact_mrr10": 0.8722349495087647,
+      "recall5_eligible_queries": 2089,
+      "exact_recall5": 0.5155301739478354,
+      "full_ndcg_linear": 0.889537187614097,
+      "full_ndcg_exponential": 0.8847920371259353,
+      "substitute_above_exact_rate": 0.258548952263943,
+      "substitute_exact_eligible_queries": 1808
+    },
+    "linear": {
+      "ndcg@5": 0.7843983191699464,
+      "ndcg@10": 0.812948557277881,
+      "slices": {
+        "model_number_query": 0.8328197830089964,
+        "specification_query": 0.8465565083226918,
+        "accessory_query": 0.8164211458352325
+      }
+    },
+    "full_ndcg_linear": 0.889537187614097
+  }
+}
