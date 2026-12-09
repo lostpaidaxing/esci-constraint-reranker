@@ -49,6 +49,6 @@ base, full = out['gte']['exp10'], out['fusion_full']['exp10']
 for k in (3, 5, 10):
     m = score(per_query(lambda i, k=k: cascade(i, k)))
     out['cascade'][f'top{k}'] = dict(m, qwen_scored=int(v.query_id.nunique() * k), gain_kept=(m['exp10'] - base) / (full - base))
-path = Path(__file__).with_suffix('.json')
+path = Path(__file__).with_name('cascade_replay_computed.json')
 path.write_text(json.dumps(out, indent=2), encoding='utf-8')
 print(json.dumps(out, indent=2))
